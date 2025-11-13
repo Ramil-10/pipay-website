@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    
+    background-image: url('images/background.jpeg');
+    background-attachment: fixed;
+    background-size: cover;
+    
+}
+img{
+    width: 200px;
+    margin: 10px;
+    margin-left: 80px;
+    border-radius: 10px;
+    margin-top: 80px;
+}
+.name{
+    background-color: violet;
+    margin: 0;
+    padding: 20px;
+    font-family:  'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 30px;
+}
